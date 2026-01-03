@@ -1,0 +1,18 @@
+# 1. 编译产物 (垃圾文件)
+target/
+*.class
+
+# 2. IDEA 配置文件 (每个人电脑设置不一样，不要传)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# 3. 本地日志
+logs/
+*.log
+
+# 4. 操作系统生成的垃圾
+.DS_Store
+Thumbs.db
+
